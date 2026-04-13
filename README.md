@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/cf33bd54-5956-48ce-90a4-6282d6caa2db
+View app in AI Studio: [https://ai.studio/apps/cf33bd54-5956-48ce-90a4-6282d6caa2db](https://dead-state-survival-1093200297277.us-west1.run.app)
 
 ## Run Locally
 
